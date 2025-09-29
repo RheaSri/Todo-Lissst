@@ -32,8 +32,8 @@ function App() {
   }
 
   return (
-    <main className="p-6 max-h-full max-w-full mx-auto bg-black">
-      <h1 className="text-8xl font-bold text-center font-lazydog text-[#b62035] mt-8 mb-8">
+    <main className="p-6 max-h-full max-w-full mx-auto bg-black font-lazydog">
+      <h1 className="text-8xl font-bold text-center text-[#b62035] mt-8 mb-8">
         Todo Lissst
       </h1>
 
@@ -44,7 +44,7 @@ function App() {
           value={newTitle}
           onChange={(e) => setNewTitle(e.target.value)}
           placeholder="Enter task"
-          className="border rounded p-2 flex-1"
+          className="border rounded p-2 flex-1 bg-black text-white"
         />
         <input
           type="datetime-local"
@@ -54,7 +54,7 @@ function App() {
         />
         <button
           onClick={addTodo}
-          className="bg-purple-600 text-white px-4 py-2 rounded"
+          className="bg-[#b62035] text-white px-4 py-2 rounded"
         >
           Add
         </button>
